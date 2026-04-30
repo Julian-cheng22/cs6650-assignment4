@@ -285,3 +285,8 @@ Results are exported as CSV and include per-request latency, version, staleness 
 
 - If a node is unreachable during replication, the system logs the error and returns `503 Service Unavailable` to the client.
 - Retry logic, failure detection, and node recovery are intentionally out of scope for this experimental system.
+
+## My Contribution (Qingyu Cheng - Module 2)
+- Implemented the core KV node service including data storage and versioning logic
+- Built the Leader-Follower replication logic with configurable write and read quorum (W=5/R=1, W=1/R=5, W=3/R=3)
+- Implemented sequential follower update and quorum read with highest-version selection
